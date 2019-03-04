@@ -33,3 +33,11 @@ Here are some important take-away points:
 ## Upload APK
 Go back to the Developer Console and click on Manage Releases. Then create a Production Release and upload your signed APK.
 
+_Android has its own virtual machine called **DVM(Dalvik Virtual Machine)**,which is used for executing the android application_
+
+## Android Architecture
+### Four main Layers of Android architecture are 
+1. Applications
+2. Application Framework
+3. Libraries and Android Runtime
+4. Linux Kernel
